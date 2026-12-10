@@ -1,4 +1,5 @@
 #include <iostream>
+#include <string>
 using namespace std;
 
 int main() {
@@ -8,6 +9,7 @@ int main() {
     cin >> name;
 
     cout << "Welcome to Git Practical 3, " << name << "!" << endl;
+    cout << "Good luck with your C++ programming!" << endl;
 
     return 0;
 }
