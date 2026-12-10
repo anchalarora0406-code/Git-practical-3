@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # Git Practical 3 - version A
+=======
+# Git Practical 3 - version B
+>>>>>>> conflict-b
 
 ## Project Description
 
